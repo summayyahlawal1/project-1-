@@ -1,0 +1,63 @@
+body{
+    display: flex;
+    justify-content: center;
+    margin-top: 100px;
+
+}
+.box1{
+background-image: url(../images/download\ \(7\).jpeg);
+background-position: center;
+background-repeat: no-repeat;
+background-size: cover;
+width: 303px;
+height: 60px;
+color: white;
+border: none;
+margin-bottom: 3px;
+text-align: center;
+ padding-top: 50px;
+
+}
+.box2{
+background-image: url(../images/lol2.jpeg);
+background-position: center;
+background-repeat: no-repeat;
+background-size: cover;
+width: 150px;
+height: 60px;
+color: black;
+border: none;
+padding-top: 50px;
+text-align: center;
+}
+.box3{
+background-image: url(../images/poop.jpeg);
+background-position: center;    
+background-repeat: no-repeat;
+background-size: cover;
+width: 150px;
+height: 60px;
+color: gold;
+border: none;
+text-align: center;
+padding-top: 50px;
+}
+.box4{
+background-image: url(../images/download\ \(13\).jpeg);
+background-position: center;
+background-repeat: no-repeat;
+background-size: cover;
+width: 303px;
+height: 60px;
+color: white;
+border: none;
+margin-bottom: 3px;
+text-align: center;
+ padding-top: 50px;
+ margin-top: 5px;
+}
+.but3{
+    display: flex;
+    gap: 3px;
+    ;
+}

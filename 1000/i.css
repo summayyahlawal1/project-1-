@@ -1,0 +1,51 @@
+body {
+    background: linear-gradient(lightpink,pink,hotpink,  deeppink, violet,orchid, purple, lightblue, lightskyblue, aqua, deepskyblue,blue, whitesmoke,  white);
+}
+.container {
+    width: 300px;
+    height: 220px;
+    border-radius: 15px;
+    text-align: center;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    background: cadetblue;
+    margin: 50px auto;
+    color: white;
+       background-image: url(../images/undefined.jpg);
+    background-size: cover;
+    background-position: center;
+    padding-bottom: 60px;
+}
+.button {
+    width: 30px;
+    height: 50px;
+    border: 2px solid green;
+    border-radius: 10px;
+    text-align: center;
+ background: turquoise;
+ 
+}
+.btn9{
+    background: rgb(48, 247, 48);
+    color: black;
+    font-size: 20px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 10px;
+    height: 30px;
+}
+.btn{
+    background: red;
+    color: white;
+    font-size: 20px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 10px;
+    height: 30px;
+}
+label {
+    color: greenyellow;
+}
+.lol{
+    margin-top: 20px;
+}

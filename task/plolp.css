@@ -1,0 +1,55 @@
+.container{
+  width: 300px;
+  margin: 50px auto;
+}
+.header{
+  width: 250px;
+  height: 35px;
+  background: linear-gradient(45deg, blue, pink);
+  color: white;
+  text-align: center;
+  padding: 10px;
+  border: radius 3px;
+}
+.sidebar{
+  width: 60px;
+  height: 100px;
+  background: linear-gradient(45deg, blue, pink);
+  color: white;
+  text-align: center; 
+}
+.con1{
+  width: 200px;
+  height: 35px;
+  background: linear-gradient(45deg, blue, pink);
+  color: white;
+  text-align: center;
+}
+.con2{
+  width: 90px;
+  height: 35px;
+  background: linear-gradient(45deg, blue, pink);
+  color: white;
+  text-align: center;
+}
+.two-three{
+  display: flex;
+  gap: 5px;
+
+}
+.wrapper{
+    display: flex; 
+      margin: 3px;
+}
+.content-wrapper{
+  margin: 3px;
+}
+.footer{
+  width: 250px;
+  height: 35px;
+  background: linear-gradient(45deg, blue, pink);
+  color: white;
+  text-align: center;
+  padding: 10px;
+  border: radius 3px; 
+}

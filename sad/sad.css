@@ -1,0 +1,39 @@
+body{
+ background-image: url(../images/OIP.jpeg);
+ background-repeat: no-repeat;
+  background-size: cover;
+ background-position: center;
+ width: 100vh;
+ width: 100vw;
+ height: 900px;
+ color: white;
+ text-align: center;
+ display: flex;
+ flex-direction: column;
+ align-items: center;
+ justify-content: center;
+
+}
+h1{
+    font-size: 4rem;
+    font-weight: bold;
+}
+button{
+   padding: 10px 50px;
+    width: 200px;
+    border: none;
+    background: pink;
+    color: white;
+    font-size: 18px ;
+    cursor: pointer;
+    border-radius: 10px;
+}
+button:hover{
+   padding: 10px 50px;
+    width: 200px;
+    border: 3px solid pink;
+    background: purple;
+    color: black;
+    cursor: pointer;
+    border-radius: 10px;
+}

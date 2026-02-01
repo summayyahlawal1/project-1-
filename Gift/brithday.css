@@ -1,0 +1,110 @@
+body{
+   background: linear-gradient(#a2d2ff,#EFB0C9);
+text-align: center;
+display: flex;
+flex-direction: column;
+align-items: center;
+font-family: "Happy Monkey", system-ui;
+ color: white;  
+}
+#img-1{
+  cursor: pointer;
+ border-radius: 50%;
+    width: 150px;
+    height: 150px;
+    border: 10px solid #EFB0C9;
+}
+h1,p,.h4,h4,h6{
+  text-shadow: 0px 0px 5px #00d0ff;
+}
+.h4,h6{
+   background-color: #EFB0C9; 
+   padding: 7px 20px;
+   margin-bottom: 0px;
+    border-radius: 3px;
+}
+#img-2{
+   cursor: pointer;
+    width: 750px;
+   height: 450px;
+    background-image: url(./me/gift\ .jpeg);
+    background-size: cover;
+    background-repeat: no-repeat;
+      border: 5px solid white;
+      transition: 3s ease;
+}
+#img-2:hover{
+     cursor: pointer;
+    background-image: url(./me/birthday-wishes.webp);
+}
+#img-3{
+     cursor: pointer;
+    width: 750px;
+   height: 450px;
+    background-image: url(./me/gift1.jpeg);
+    background-size: cover;
+    background-repeat: no-repeat;
+      border: 5px solid white;
+        transition: 3s ease;
+}
+#img-3:hover{
+     cursor: pointer;
+    background-image: url(./me/quby.gif);
+}
+#img-4{
+   cursor: pointer;
+    width: 750px;
+   height: 400px;
+    background-image: url(./me/gift2.jpeg);
+    background-size: cover;
+    background-repeat: no-repeat;
+      border: 5px solid white;
+        transition: 3s ease;
+}
+#img-4:hover{
+     cursor: pointer;
+    background-image: url(./me/iloveu.gif);
+}
+#img-5{
+     cursor: pointer;
+    width: 750px;
+   height: 400px;
+       background-image: url(./me/gift1.jpeg);
+    background-size: cover;
+    background-repeat: no-repeat;
+      border: 5px solid white;
+        transition: 3s ease;
+}
+#img-5:hover{
+     cursor: pointer;
+       background-image: url(./me/ho.gif);
+}
+#img-6{
+     cursor: pointer;
+    width: 750px;
+   height: 200px;
+    background-image: url(./me/gift2.jpeg);
+    background-size: cover;
+    background-repeat: no-repeat;
+      border: 5px solid white;
+        transition: 3s ease;
+}
+#img-6:hover{
+     cursor: pointer;
+       background-image: url(./me/mom-mother.gif);
+}
+.brithday{
+  width: 900px;
+  height: 600px;
+  text-align: center;
+}
+.brithday h4{
+font-size: 20px;
+}
+.footer{
+  background: none;
+  font-size: 22px;
+  font-weight: bold;
+  padding: 20px 0px;
+  color: white;
+}

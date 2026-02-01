@@ -1,0 +1,52 @@
+body{
+    background: lightskyblue;
+}
+    .container{
+            width: 200px;
+            height: 300px;
+    margin: 50px auto;
+    border-radius: 10px;
+    background: white;
+    ;
+    }
+.details{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.details > input{
+    width: 150px;
+    height: 30px;
+    border-radius: 5px;
+border: none;
+background: whitesmoke;
+    margin: 0px auto;
+    display: flex;
+}
+.details > label{
+    margin-left: 25px;
+}
+h1{
+    text-align: center;
+    color: white;
+    font-weight: bold;
+}
+h2{
+    text-align: center;
+    color: black;
+}
+button{
+          width: 150px;
+    height: 30px;
+    border: none;
+    border-radius: 5px;
+    background: lightskyblue;
+    color: white;
+    margin: 10px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    font-style: italic;
+    font-size: 16px;
+ }

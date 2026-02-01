@@ -1,0 +1,25 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(45deg, pink,deeppink,lightpink,hotpink);
+}
+#id{
+     width: 400px;
+    height: 200px;
+    background:linear-gradient(45deg,hotpink,lightpink,deeppink,pink);
+    border: 2px  solid paleturquoise;
+    color: black ;
+    cursor: pointer;
+    border-radius: 20px;
+    transition: 1s ease;
+    text-align: center;
+   
+
+
+}
+#id:hover{
+    /* transform: scale(3,2); */
+     transform: rotate(360deg);
+}

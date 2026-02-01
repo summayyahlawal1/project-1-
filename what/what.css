@@ -1,0 +1,23 @@
+body{
+    background: linear-gradient(pink,purple,aqua,lightpink, violet,aquamarine);
+}
+.container{
+ display: grid;
+ grid-template-columns: repeat(3, 1fr);
+ gap: 10px;
+ width: 650px;
+    background: linear-gradient(aqua,blue,skyblue,lightskyblue);
+ padding: 5px;
+ margin: 50px auto;
+}
+.img1{
+    width:200px;
+    height: 150px;
+}
+p{
+    text-align: center;
+}
+.s{
+    border: 1px solid gray;
+    width: 200px;
+}

@@ -1,0 +1,50 @@
+body{
+     background: linear-gradient(blue, blueviolet);
+}
+.con{
+        background: white;
+    padding: 15px;
+    width: 250px;
+    height: 300px;
+    border-radius: 5px;
+    margin: 50px auto;
+    text-align: center;
+}
+h2{
+    color: blue;
+    font-weight: bolder;
+}
+input{
+    width: 100%;
+    height: 30px;
+    box-shadow: 2px lightcyan;
+    padding-left: 40px;
+    box-sizing: border-box;
+    position: relative;
+    font-size: 17px;
+}
+.fa-child-dress{
+    position: absolute;
+   left: 515px;
+top: 140px;
+    color: grey;
+}
+.fa-envelope{
+    position: absolute;
+   left: 519px;
+    bottom: 355px;
+    color: grey;
+}
+.fa-lock{
+    position: absolute;
+    left: 515px;
+  top: 235px;
+    color: grey;
+}
+button{
+    width: 100px;
+    border-radius: 10px;
+    color: white;
+    background: linear-gradient(blue,purple);
+    gap: 8px;
+}

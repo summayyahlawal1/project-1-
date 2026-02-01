@@ -1,0 +1,35 @@
+body{
+    background: linear-gradient(45deg, pink,lightblue,violet,aqua);
+    text-align: center;
+    font-family: sans-serif;
+}
+#slay{
+  width: 200px;
+    height: 75px;
+    background:linear-gradient(45deg,  aqua,  violet,  lightblue, pink);
+    text-align: center;
+    margin-top: 200px;
+    letter-spacing:9px ;
+    border: none;
+    color: black ;
+    cursor: pointer;
+    border-radius: 20px;
+    font-size: 20px;
+    font-weight: bold;
+    transition: 1s ease;
+}
+#slay:hover{
+    background: linear-gradient(45deg,  lightblue, pink, aqua, violet);
+    width: 200px;
+    height: 75px;
+    text-align: center;
+    letter-spacing:9px ;
+    margin: 200px auto;
+    border: none;
+    color: black ;
+    cursor: pointer;
+    border-radius: 20px;
+    font-size: 20px;
+    font-weight: bold;
+
+}
